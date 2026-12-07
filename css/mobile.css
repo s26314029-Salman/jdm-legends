@@ -1,0 +1,688 @@
+/* Website template by freewebsitetemplates.com */
+@media only screen and (min-width : 320px) and (max-width : 568px) {
+	
+}
+@media only screen and (max-width : 568px) and (orientation : landscape) {
+	
+}
+	@media only screen and (max-width : 918px) {
+	#body {
+		margin: 0;
+		min-height: 1175px;
+		padding: 0;
+		width: 100%;
+		z-index: 3;
+	}
+	#body.home {
+		margin: 0;
+		padding: 0;
+		width: 100%;
+	}
+	#body.home .header div, #body.home .body div, #body.home .footer div, #body.about .header div, #body .header div, #body.about .body div, #body.about .footer div, #body.about .section div {
+		margin: 0 auto;
+		max-width: none;
+		overflow: hidden;
+		padding: 10% 0;
+		position: relative;
+		width: 95%;
+	}
+	#body.home .header div img.satellite{
+		left: 2px;
+	}
+	#body.home .header div h1 {
+		float: none;
+		margin: 0;
+		padding: 30% 0 10%;
+		text-align: center;
+		width: 100%;
+	}
+	#body.home .header div h2 {
+		float: none;
+		margin: 0;
+		padding: 0 0 10% 0;
+		text-align: center;
+		width: 100%;
+	}
+	#body.home .header div a.more{
+		float: none;
+		margin: 0 auto;
+		z-index: 55;
+	}
+	#body.home .header div h3{
+		margin: 106px 0 0;
+		width: 100%;
+	}
+	#body.home .header div ul, #body.home .footer div ul, #body.home .footer div ul li ul {
+		margin: 0;
+		padding: 10% 0;
+		width: 100%;
+	}
+	#body.home .header div ul li:first-child, #body.home .header div ul li {
+		border: none;
+		float: none;
+		margin: 10% 0;
+		width: 100%;
+	}
+	#body.home .header div ul li a{
+		margin: 0 auto;
+	}
+	#body.home .header div ul li a img, #body .header div .article ul li a img {
+		margin: 0 auto;
+	}
+	#body.home .body div h1, #body.home .body div p {
+		width: 100%;
+	}
+	#body.home .footer div ul li:first-child, #body.home .footer div ul li, #body .header div .sidebar ul li ul {
+		float: none;
+		margin: 0 0 10%;
+		padding: 0;
+		width: 100%;
+	}
+	#body.home .footer div ul li h1, #body.home .footer div ul li ul li h1, #body.home .footer div ul li ul li span {
+		float: none;
+		text-align: center;
+		width: 100%;
+	}
+	#body.home .footer div ul li a{
+		height: 100%;
+		width: 100%;
+	}
+	#body.home .footer div ul li a img{
+		margin: 0 auto;
+		width: 90%;
+	}
+	#body.home .footer div ul li a span {
+		left: 46%;
+		top: 39%;
+	}
+	#body.home .footer div ul li ul li:first-child, #body.home .footer div ul li ul li {
+		width: 100%;
+	}
+	#body.home .footer div ul li ul li a.more{
+		float: none;
+		margin: 0 auto;
+	}
+	#body.home .footer div ul li ul li a {
+		display: block;
+		float: none;
+		height: 90px;
+		margin: 0 auto;
+		padding: 0;
+		width: 100px;
+	}
+	#body.about .header div h1, #body .header div h1, #body.about .header div h2, #body.about .header div p, #body.about .body div h2, #body.about .body div p, #body.about .footer div h2, #body.about .footer div p, #body.about .section div h2, #body.about .section div p, #body .header div ul li div h1, #body .header div ul li div p, #body .header div h2, #body .header div p, #body .header div .sidebar ul li h1, #body .header .contact h2 {
+		float: none;
+		text-align: center;
+		width: 100%;
+	}
+	#body.about .body div img, #body.about .footer div img, #body .header div ul li a img, #body .header div ul li div a.more, #body .header div .article ul li a.more, #body .header div .sidebar ul li ul li a img, #body .header div .sidebar ul li a img {
+		float: none;
+		margin: 0 auto;
+	}
+	#body .header div ul, #body .header div .article ul, #body .header div .sidebar ul {
+		max-width: none;
+		padding: 0;
+		width: 100%;
+	}
+	#body .header div ul li a, #body .header div .article ul li a, #body .header div .sidebar ul li a, #body .header div .sidebar ul li ul li a {
+		float: none;
+		height: auto;
+		margin: 0 auto;
+		width: auto;
+	}
+	#body .header div ul li div, #body .header div .article, #body .header div .sidebar {
+		float: none;
+		margin: 0;
+		padding: 10% 0;
+		width: 100%;
+	}
+	#body .header div .sidebar ul li ul li h2, #body .header div .sidebar ul li ul li span, #body .header div .article ul li h1, #body .header div .article ul li span, #body .header div .article ul li p, #body .header div .sidebar ul li h2, #body .header div .sidebar ul li span {
+		float: none;
+		padding: 2% 0 1%;
+		text-align: center;
+		width: 100%;
+	}
+	#body .header div form{
+		width: 100%;
+	}
+	#body .header div form input, #body .header div form textarea {
+		-webkit-appearance: none;
+appearance: none;
+		border-radius: 0;
+		margin: 0 auto 10%;
+		width: 90%;
+	}
+	#body .header div form input#submit{
+		-webkit-appearance: none;
+		appearance: none;
+		border-radius: 0;
+		float: none;
+		margin: 0 auto;
+	}
+	#footer{
+		width: 100%;
+	}
+	#footer .connect{
+		width: 100%;
+	}
+	#footer .connect div, #footer .footnote div {
+		margin: 0 auto;
+		padding: 10% 0;
+		width: 95%;
+	}
+	#footer .connect div h1{
+		float: none;
+		font-size: 17px;
+		line-height: 20px;
+		margin: 0;
+		padding: 0 0 10%;
+		text-align: center;
+		width: 100%
+	}
+	#footer .connect div div{
+		float: none;
+		margin: 0 auto;
+		padding: 0;
+		width: 210px;
+	}
+	#footer .connect div div a.facebook, #footer .connect div div a.twitter, #footer .connect div div a.googleplus, #footer .connect div div a.pinterest {
+		margin: 0 10px;
+	}
+	#footer .footnote div p{
+		width: 100%;
+	}
+}
+@media only screen and (max-width : 959px) {
+	body #page {
+		margin: 0;
+		padding: 0;
+		width: auto;
+	}
+	html {
+		-webkit-text-size-adjust: none;
+	}
+	img {
+		max-width: 100%;
+	}
+	body #page {
+		margin: 0;
+		overflow: hidden;
+		padding: 0;
+		width: auto;
+	}
+	#header {
+		min-height: 73px;
+		width: 100%;
+	}
+	#header div {
+		margin: 0 auto;
+		max-width: none;
+		min-height: 105px;
+		width: 95%;
+	}
+	#header div a.logo {
+		display: block;
+		float: left;
+		height: 60px;
+		margin: 5% 0 0;
+		padding: 0;
+		width: 79%;
+	}
+	#header div span#mobile-navigation {
+		background: transparent url(../images/mobile/mobile-menu.png) no-repeat;
+		display: block;
+		height: 50px;
+		margin: 0;
+		padding: 0 0 0 0;
+		position: absolute;
+		right: 3%;
+		top: 14px;
+		width: 50px;
+		z-index: 999;
+	}
+	#header div > ul#navigation {
+		background-image: none;
+		background: rgba(98, 0, 49, 0.91);
+		border: 1px solid #f1f2f2;
+		border-radius: 0;
+		display: none;
+		float: none;
+		height: auto;
+		padding: 0;
+		position: absolute;
+		right: 3%;
+		top: 64px;
+		width: 92%;
+		z-index: 1000;
+	}
+	#header div > ul#navigation > li {
+		border-left: 0;
+		border-top: 1px solid #f1f2f2;
+		margin: 0;
+		height: auto;
+		padding: 0;
+		position: relative;
+		text-align: left;
+		width: 100%;
+	}
+	#header div > ul#navigation > li:first-child {
+		border-top: 0;
+	}
+	#header div > ul#navigation > li:hover {
+		background-color: transparent;
+	}
+	#header div ul#navigation li a {
+		border: none;
+		color: #eeeced;
+		display: block;
+		font-family: Arial;
+		font-size: 1.125em;
+		font-weight: normal;
+		height: 3em;
+		line-height: 3.125em;
+		min-height: 54px;
+		padding: 0 10px;
+		text-align: left;
+		text-decoration: none;
+		text-shadow: none;
+		width: auto;
+	}
+	#header div .mobile-submenu {
+		background: rgba(98, 0, 49, 0.91) url(../images/mobile/mobile-expand.png) no-repeat center;
+		border-left: 1px solid #f1f2f2;
+		display: inline-block;
+		height: 3.4em;
+		position: absolute;
+		right: 0;
+		top: 0;
+		width: 50px;
+		z-index: 0;
+	}
+	#header div ul#navigation li ul {
+		background: none;
+		border-top: 1px solid #f1f2f2;
+		padding: 0;
+		position: static;
+		right: 0;
+		text-align: left;
+		width: 100%;
+		z-index: 999;
+	}
+	#header div ul#navigation li ul, #header div ul#navigation li:hover ul {
+		display: none;
+	}
+	#header div ul#navigation li {
+		height: auto;
+		width: 100%;
+		z-index: 40;
+	}
+	#header div ul#navigation li ul li {
+		background: rgba(98, 0, 49, 0.91);
+		border-top: 1px solid #f1f2f2;
+		display: block;
+		height: auto;
+		margin: 0;
+		padding: 0;
+		text-align: left;
+		width: 100%;
+	}
+	#header div ul#navigation li ul li:first-child {
+		border: none;
+	}
+	#header div ul#navigation li ul li a {
+		background: rgba(98, 0, 49, 0.91);
+		color: #eeeced;
+		padding-left: 20px;
+		text-align: left;
+		text-decoration: none;
+		width: auto;
+	}
+	#header div ul#navigation li:hover a, #header div ul#navigation li.selected a, #header div ul#navigation li:hover ul li a, #header div ul#navigation li:hover ul li a:hover, #header div ul#navigation li ul li.selected a {
+		display: block;
+	}
+	#header div ul#navigation li.selected > a {
+		background: rgba(0, 0, 0, 0.91);
+		color: #eeeced;
+		text-decoration: none;
+	}
+	#header div ul li.selected a, #header div ul li.selected a:hover, #header div ul li.menu ul#selected li.selected a {
+		color: #eeeced;
+		text-decoration: none;
+	}
+}
+
+/* ===== PREMIUM JDM MOBILE NAVIGATION ===== */
+
+@media screen and (max-width: 768px) {
+
+    #header {
+        background: #080808 !important;
+        border-bottom: 2px solid #E50914;
+    }
+
+    #header div ul#navigation {
+        background: rgba(10, 10, 10, 0.97) !important;
+        backdrop-filter: blur(15px);
+        border: 1px solid #333 !important;
+        border-radius: 15px;
+        padding: 15px !important;
+        box-sizing: border-box;
+        box-shadow: 0 0 25px rgba(229, 9, 20, 0.25);
+        animation: mobileMenuIn 0.4s ease;
+    }
+
+    #header div ul#navigation li {
+        width: 100% !important;
+        float: none !important;
+        background: transparent !important;
+        border: none !important;
+        margin: 10px 0 !important;
+        padding: 0 !important;
+    }
+
+    #header div ul#navigation li a {
+        display: flex !important;
+        align-items: center;
+        gap: 15px;
+        background: #191919 !important;
+        color: #F5F5F5 !important;
+        border: 1px solid #333 !important;
+        border-radius: 10px;
+        padding: 16px !important;
+        font-size: 16px !important;
+        font-weight: bold;
+        letter-spacing: 2px;
+        line-height: 24px !important;
+        min-height: 0 !important;
+        text-align: left;
+        transition: all 0.3s ease;
+    }
+
+    /* Active page */
+
+    #header div ul#navigation li.selected > a {
+        background: linear-gradient(
+            90deg, #40080C, #191919
+        ) !important;
+        color: #E50914 !important;
+        border-color: #E50914 !important;
+        box-shadow: 0 0 15px rgba(229, 9, 20, 0.4);
+    }
+
+    /* Hover and touch effects */
+
+    #header div ul#navigation li a:hover,
+    #header div ul#navigation li a:active {
+        background: #31090C !important;
+        border-color: #E50914 !important;
+        color: #E50914 !important;
+        transform: translateX(3px);
+    }
+
+    /* Navigation symbols */
+
+    #navigation li:nth-child(1) a::before {
+        content: "⌂";
+    }
+
+    #navigation li:nth-child(2) a::before {
+        content: "◎";
+    }
+
+    #navigation li:nth-child(3) a::before {
+        content: "⚡";
+    }
+
+    #navigation li:nth-child(4) a::before {
+        content: "▧";
+    }
+
+    #navigation li:nth-child(5) a::before {
+        content: "♙";
+    }
+
+    #navigation li a::before {
+        color: #E50914;
+        font-size: 24px;
+        width: 25px;
+        text-align: center;
+    }
+
+    #navigation li a::after {
+        content: "›";
+        color: #E50914;
+        font-size: 26px;
+        margin-left: auto;
+    }
+
+    @keyframes mobileMenuIn {
+        from {
+            opacity: 0;
+            transform: translateY(-15px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        #header div ul#navigation {
+            animation: none;
+        }
+
+        #header div ul#navigation li a {
+            transition: none;
+            transform: none;
+        }
+    }
+}
+
+/* ===== JDM PREMIUM MOBILE HOMEPAGE ===== */
+
+@media screen and (max-width: 768px) {
+
+    #page #body.home .header h1 {
+        font-size: 30px !important;
+        letter-spacing: 2px;
+    }
+
+    #page #body.home .header h2 {
+        font-size: 19px !important;
+        letter-spacing: 1px;
+    }
+
+    #page #welcome-message {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+        padding: 0 12px;
+    }
+
+    /* Consistent car collection cards */
+
+    #page .car-collection {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 20px auto !important;
+    }
+
+    #page .car-collection li {
+        display: flex !important;
+        flex-direction: column;
+        justify-content: flex-start;
+        width: auto !important;
+        height: 100%;
+        float: none !important;
+        margin: 0 !important;
+        box-sizing: border-box;
+        overflow: hidden;
+        border-radius: 8px;
+        background: #191919;
+    }
+
+    #page .car-collection li img {
+        display: block;
+        width: 100% !important;
+        height: 120px !important;
+        object-fit: cover;
+        margin: 0 !important;
+    }
+
+    #page .car-collection li a {
+        font-family: 'Rajdhani', sans-serif !important;
+        font-size: 14px !important;
+        line-height: 1.5;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    #page #body.home .header a.more {
+        font-family: 'Rajdhani', sans-serif !important;
+        font-weight: 700;
+        font-size: 17px !important;
+        letter-spacing: 1px;
+        border-radius: 6px;
+    }
+}
+
+/* ===== JDM MOBILE LAYOUT FIX ===== */
+
+@media screen and (max-width: 768px) {
+
+    /* Remove unnecessary black space */
+
+    #page #body.home,
+    #page #body.home .header,
+    #page #body.home .header > div,
+    #page #body.home .body,
+    #page #body.home .body > div {
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+    }
+
+    #page #body.home .header {
+        padding-bottom: 25px !important;
+        margin-bottom: 0 !important;
+    }
+
+    #page #body.home .body {
+        padding-top: 25px !important;
+        padding-bottom: 25px !important;
+        margin-top: 0 !important;
+    }
+
+    /* Perfectly aligned car collection */
+
+    #page #body.home .car-collection {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: stretch;
+        gap: 12px;
+        height: auto !important;
+        min-height: 0 !important;
+        margin: 20px auto !important;
+    }
+
+    #page #body.home .car-collection li {
+        height: auto !important;
+        min-height: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        border: 1px solid #E50914 !important;
+        border-radius: 8px;
+        overflow: hidden;
+        background: #191919;
+        box-shadow: 0 0 10px rgba(229, 9, 20, 0.25);
+        transform: none !important;
+    }
+
+    #page #body.home .car-collection li a {
+        display: block;
+        height: auto !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    #page #body.home .car-collection li img {
+        display: block;
+        width: 100% !important;
+        height: 130px !important;
+        object-fit: cover;
+        object-position: center;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Reduce spacing around speed converter */
+
+    #page #speed-converter {
+        margin: 25px auto !important;
+        min-height: 0 !important;
+        height: auto !important;
+        box-sizing: border-box;
+    }
+
+    /* Reduce spacing in lower sections */
+
+    #page #jdm-more {
+        padding: 35px 20px !important;
+        margin-top: 20px !important;
+    }
+}
+
+/* ===== JDM FINAL MOBILE CARD POLISH ===== */
+
+@media screen and (max-width: 768px) {
+
+    #page #body.home .car-collection li {
+        border: 1px solid #E50914 !important;
+        border-radius: 10px;
+        box-shadow: 0 0 12px rgba(229, 9, 20, 0.35);
+    }
+
+    #page #body.home .car-collection li a {
+        display: flex !important;
+        flex-direction: column;
+        justify-content: flex-start;
+        width: 100% !important;
+        height: 100% !important;
+        padding: 0 !important;
+    }
+
+    #page #body.home .car-collection li img {
+        width: 100% !important;
+        height: 135px !important;
+        object-fit: cover;
+        margin: 0 !important;
+    }
+
+    #page #body.home .car-collection li span {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Rajdhani', sans-serif !important;
+        font-size: 14px !important;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        min-height: 48px;
+        padding: 10px 5px !important;
+        margin: 0 !important;
+        box-sizing: border-box;
+        background: #191919;
+        color: #FFFFFF;
+    }
+
+    #page #body.home .header > div {
+        padding-bottom: 10px !important;
+    }
+
+    #page #speed-converter {
+        margin: 15px auto !important;
+    }
+}
